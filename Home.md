@@ -88,7 +88,6 @@ we want to modle it to be attractive and easy to learn. <br>
 For example the VR: <br>
 VR is a field that is growing in the industry, and creating escape room like that can benefit.
 There are many escape room in VR, but none of what we found is related to math and the ability to expend the knowledge in that field.
-<br>
 ![image](https://user-images.githubusercontent.com/57447482/139209617-a48ebefa-8fde-45fe-8f4b-a42b2170c970.png)
 and : 
 ![image](https://user-images.githubusercontent.com/57447482/139209728-ee0d49c9-ebfa-41c4-80fa-c8672e03d9c9.png)
