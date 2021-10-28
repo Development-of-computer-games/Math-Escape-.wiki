@@ -84,8 +84,11 @@ For example, there are several apps, each related to a diffrenct subject :
 - fractions : <br>
 ![image](https://user-images.githubusercontent.com/57447482/139211492-7affc9fc-ed00-42ff-bbac-f672955ca0a0.png) <br>
 we want to create whole app, which focus on math. the levels of the rooms will be based on the experty, excatly like the diffrenct apps.
-we want to modle it to be attractive and easy to learn.
-For example the VR:
+we want to modle it to be attractive and easy to learn. <br>
+For example the VR: <br>
+VR is a field that is growing in the industry, and creating escape room like that can benefit.
+There are many escape room in VR, but none of what we found is related to math and the ability to expend the knowledge in that field.
+<br>
 ![image](https://user-images.githubusercontent.com/57447482/139209617-a48ebefa-8fde-45fe-8f4b-a42b2170c970.png)
 and : 
 ![image](https://user-images.githubusercontent.com/57447482/139209728-ee0d49c9-ebfa-41c4-80fa-c8672e03d9c9.png)
