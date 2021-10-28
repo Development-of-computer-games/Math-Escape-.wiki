@@ -64,3 +64,10 @@ The player needs to escape the room, possiblly one room can lead to another whic
 ## Market survey:
 There are few escape rooms that related to math but none of them is giving the challenge to the player as we continue playing.
 We want to create an adult\child game, depend on the experty of the user and give them learning options in the most attractive way that is possible.
+
+For example there are several easy, and unchallenging \ un-attractive games, the challenge is not growing and the learning of math is very visible, and not giving the game vibe 
+as we want the players to learn while they think they are playing.
+![image](https://user-images.githubusercontent.com/57447482/139207221-52afffe0-12c0-4e01-a2ba-d2fb145e2be2.png)
+
+we want the graphic to be more attractive to the user.
+We want the challenges to be hidden and for it to feel like a game rather then teaching and learning.
