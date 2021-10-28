@@ -71,3 +71,13 @@ as we want the players to learn while they think they are playing.
 
 we want the graphic to be more attractive to the user.
 We want the challenges to be hidden and for it to feel like a game rather then teaching and learning.
+
+Furether more, now in thie era, there are VR games, especially escape-room games in vr.
+It gives the user the feeling that they are in the game themselves. 
+For example :
+![image](https://user-images.githubusercontent.com/57447482/139209617-a48ebefa-8fde-45fe-8f4b-a42b2170c970.png)
+and : 
+![image](https://user-images.githubusercontent.com/57447482/139209728-ee0d49c9-ebfa-41c4-80fa-c8672e03d9c9.png)
+By all those exsisting vr's of escape room, we can create a challenging teaching game.
+
+In the market there isnt such a game who's relating to math teaching in an attractive adult way.
