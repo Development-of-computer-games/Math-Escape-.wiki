@@ -75,14 +75,14 @@ We want the challenges to be hidden and for it to feel like a game rather then t
 Furether more, now in thie era, there are VR games, especially escape-room games in vr.
 It gives the user the feeling that they are in the game themselves. 
 For example, there are several apps, each related to a diffrenct subject :
-- equations :
+- equations : <br>
 ![image](https://user-images.githubusercontent.com/57447482/139211283-cd644c7c-87e6-4085-a0d8-5486dfc58f35.png)
-- graphs :
+- graphs : <br>
 ![image](https://user-images.githubusercontent.com/57447482/139211354-f9398652-aa91-4970-935f-2e42997a5fe6.png)
-- expressions:
+- expressions: <br>
 ![image](https://user-images.githubusercontent.com/57447482/139211454-b53caaa1-790e-4b1d-ab42-e833f862ea57.png)
-- fractions :
-![image](https://user-images.githubusercontent.com/57447482/139211492-7affc9fc-ed00-42ff-bbac-f672955ca0a0.png)
+- fractions : <br>
+![image](https://user-images.githubusercontent.com/57447482/139211492-7affc9fc-ed00-42ff-bbac-f672955ca0a0.png) <br>
 we want to create whole app, which focus on math. the levels of the rooms will be based on the experty, excatly like the diffrenct apps.
 we want to modle it to be attractive and easy to learn.
 For example the VR:
