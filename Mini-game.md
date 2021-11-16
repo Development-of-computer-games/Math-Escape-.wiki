@@ -1,0 +1,3 @@
+We created mini escape room. The riddle is showen on the main screen. There is a player, can be moved with the arrow keys.
+the is a question  brick and when the player realize he has to touch it a clue is revealed on the screen of what to do.
+Our planned escape room will of course be much better planned and graphics, the clues will be well hidden and there will be diffrent alternative to achieve the goal. But it gives a notion of what we want to accomplish.
